@@ -188,7 +188,7 @@ Professional Profiles:
       $$M(q)\ddot{q} + C(q, \dot{q})\dot{q} + g(q) = \tau, \quad x^T \left( \dot{M}(q) - 2C(q, \dot{q}) \right) x = 0$$
       <p>Damped Least Squares (DLS) inverse kinematics with null-space manipulability $w(q)$ optimization:</p>
       $$\dot{q} = J^\dagger_\lambda \mathbf{v}_e + \left( I - J^\dagger_\lambda J \right) \nabla_q w(q), \quad J^\dagger_\lambda = J^T \left( J J^T + \lambda^2 I \right)^{-1}$$
-      <sub><b>Realization:</b> <code>project-spidey-hexapod</code> (18-DOF) &amp; 3-DOF Arm · ±1 mm physical repeatability</sub>
+      <sub><b>Realization:</b> 3-DOF Manipulator (±1 mm physical repeatability) &amp; <code>project-spidey-hexapod</code> (18-DOF, &lt;450 µs FPU IK)</sub>
     </td>
   </tr>
   <tr>
@@ -556,16 +556,16 @@ To keep real-time control loops deterministic from silicon registers up to ROS 2
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/FYP-SPIDEY%20Hexapod-7b61ff?style=for-the-badge&logo=microchip&logoColor=white" alt="Final Year Project: SPIDEY 18-DOF Hexapod Robot by Abdullah Bin Zafar"/>
-<img src="https://img.shields.io/badge/18%20DOF-Hexapod%20Locomotion-00d4ff?style=for-the-badge" alt="18 Degrees of Freedom Hexapod Locomotion Kinematics"/>
-<img src="https://img.shields.io/badge/%C2%B11mm-Physical%20Repeatability-10b981?style=for-the-badge" alt="Plus-Minus 1mm Physical Robot Positional Repeatability"/>
-<img src="https://img.shields.io/badge/ESP32%20%2B%20STM32-Control%20Architecture-f59e0b?style=for-the-badge" alt="Dual MCU Architecture: ESP32 Gait Planner and STM32 Servo Driver"/>
+<img src="https://img.shields.io/badge/FYP%202026-SPIDEY%20USAR%20Hexapod%20(In%20Development)-7b61ff?style=for-the-badge&logo=microchip&logoColor=white" alt="Final Year Project 2026: SPIDEY 18-DOF USAR Hexapod Robot (In Development)"/>
+<img src="https://img.shields.io/badge/18%20DOF-%3C450%C2%B5s%20Analytical%20IK-00d4ff?style=for-the-badge" alt="18 Degrees of Freedom Analytical Inverse Kinematics in under 450 microseconds"/>
+<img src="https://img.shields.io/badge/RP2350%20%2B%20ESP32--CAM-Two--Loop%20Architecture-10b981?style=for-the-badge" alt="Two-Loop Architecture: Raspberry Pi Pico 2 W RP2350 Reflex Loop and ESP32-CAM YOLO26n Edge AI"/>
+<img src="https://img.shields.io/badge/Hybrid%20Actuation-DS3218%20%2B%20MG996R%20(1.21x%20SF)-f59e0b?style=for-the-badge" alt="Hybrid Servo Split: 6x DS3218 21.5 kg.cm Femurs and 12x MG996R Coxa/Tibia"/>
 
 </div>
 
 <br/>
 
-**SPIDEY** is an 18-DOF hexapod robot built from scratch as the Final Year Project at UET Lahore. Every component — from the custom PCB layout to the CNC-machined aluminum frame — was designed, fabricated, and validated by **Abdullah Bin Zafar**.
+**SPIDEY** is an 18-DOF Urban Search &amp; Rescue (USAR) bio-inspired hexapod robot currently under active development as our Final Year Project at **UET Lahore (Faisalabad Campus)**, led by **Abdullah Bin Zafar**. It unifies a **0 ms Wi-Fi-independent onboard reflex loop** on the **Raspberry Pi Pico 2 W (RP2350)** with an asynchronous **YOLO26n NMS-Free Edge AI &amp; Survivor Triage Ground Station**, bridged into the `principia-robotica` Control Barrier Function safety filter and `antigravity-robotics-plugin` MCP sandbox.
 
 <table>
   <tr>
@@ -601,17 +601,18 @@ To keep real-time control loops deterministic from silicon registers up to ROS 2
   </tr>
 </table>
 
-**Technical Specifications:**
+**Technical Specifications (Active USAR FYP Architecture):**
 
-| Parameter | Value |
+| Parameter | Specification / Verified Design Target |
 | :--- | :--- |
-| **DOF** | 18 (3 per leg × 6 legs) |
-| **Control MCU** | ESP32 (gait planner) + STM32 (servo driver) |
-| **Inverse Kinematics** | DLS (Damped Least Squares) with null-space optimization |
-| **Positional Repeatability** | ±1 mm |
-| **Servo Torque** | 20 kg·cm (MG996R) |
-| **Communication** | CAN bus + UART at 921.6 kbaud |
-| **Safety Layer** | CBF-QP forward invariance via `principia-robotica` |
+| **Project Status** | **Active Final Year Project (In Development — UET Lahore, FSD Campus)** |
+| **DOF &amp; Link Geometry** | 18 DOF (3 per leg × 6 legs; `Coxa 43 mm`, `Femur 60 mm`, `Tibia 104 mm`; `1.85 kg` PETG matrix) |
+| **Loop 1 (Onboard Reflex MCU)** | **Raspberry Pi Pico 2 W (`RP2350`)** — Dual Cortex-M33 @ `150 MHz`, Hardware FPU, `0 ms` Wi-Fi dependency |
+| **Loop 2 (Edge AI &amp; USAR)** | **ESP32-CAM (`OV2640`)** → Ground Station **YOLO26n NMS-Free ONNX (`cv2.dnn`, `imgsz=320`)** + SOS Captive Portal &amp; BLE RSSI Radar |
+| **Kinematics &amp; Stabilization** | Closed-Form Analytical 18-DOF IK (`&lt; 450 µs`) + `100 Hz` `MPU6050` PID (`&lt; 0.5°` tilt), CoM Slope Shift &amp; 5-Leg Fault-Tolerant Gait |
+| **Hybrid Actuation (`1.21×` SF)** | `6× DS3218` (`21.5 kg·cm` CNC heatsink) on Femurs (`17.8 kg·cm` peak load) + `12× MG996R` (`11.0 kg·cm`) on Coxa/Tibia via Dual `PCA9685` (`0x40`, `0x41`) |
+| **Power &amp; Comms Integrity** | `2S 5000 mAh LiPo` → `5V/20A Synchronous UBEC` (`η = 0.92`) + `4700 µF` surge bank · Binary UDP with SAE J1850 `CRC-8` (`0x1D`) |
+| **Formal Safety &amp; Sensors** | `VL53L0X` Laser ToF crash-stop (`&lt; 200 mm`) + `principia-robotica` CBF forward invariance &amp; `antigravity-robotics-plugin` MCP gateway |
 
 ---
 
@@ -676,7 +677,7 @@ Interloop Limited is Pakistan's largest hosiery and textile exporter — a **For
 
 | Course | Instructor | Hardware / Software Deliverable |
 | :--- | :--- | :--- |
-| **Robotics & Automation** | *Dr. Bilal A. Bhatti* | **18-DOF Hexapod (SPIDEY FYP):** DLS-IK · CAN bus · custom PCB · ±1 mm repeatability |
+| **Robotics & Automation** | *Dr. Bilal A. Bhatti* | **18-DOF Hexapod (SPIDEY FYP — Active):** RP2350 · &lt;450 µs Analytical IK · Hybrid DS3218/MG996R · CBF safety |
 | **Control Systems Design** | *Dr. M. Suleman Bhatti* | **Autonomous Drone (Attitude Hold):** EKF sensor fusion · PID cascade · &lt;2° attitude error |
 | **Digital Signal Processing** | *Umar Siddique Virk* | **Real-Time Audio FFT:** ARM CMSIS-DSP · 44.1 kHz · STM32 DAC output |
 | **Microprocessors & Embedded** | *Faculty Team* | **STM32 Motor Driver:** DRV8833 · H-bridge · encoder feedback · closed-loop velocity control |
