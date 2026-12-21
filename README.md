@@ -19,6 +19,7 @@ Primary Repositories:
   - https://github.com/EngineerAbdullahBinZafar/antigravity-robotics-plugin
   - https://github.com/EngineerAbdullahBinZafar/ros2-hardware-bridge
 Canonical Portfolio: https://thequietwealthjournal.vercel.app
+<a href="https://apify.com/engineer_abz"><img src="https://img.shields.io/badge/Apify_Store-Live_MCP_APIs-00C853?style=for-the-badge&logo=apify&logoColor=white" alt="Apify Store Live MCP APIs by @engineer_abz"/></a>
 Professional Profiles:
   - LinkedIn: https://linkedin.com/in/abdullah-bin-zafar
   - GitHub: https://github.com/EngineerAbdullahBinZafar
@@ -789,3 +790,14 @@ Industrial Automation, Embedded RTOS & Control Systems (Siemens · ABB · Bosch 
 </sub>
 
 </div>
+
+<!-- APIFY-CLOUD-MCP-SHOWCASE -->
+## ☁️ Production Cloud APIs & MCP Tools ([Apify Store `@engineer_abz`](https://apify.com/engineer_abz))
+
+| Live Cloud Actor | Specs | Core Capabilities |
+| :--- | :---: | :--- |
+| **[AI Readiness, GEO & `llms.txt` Auditor (75+ AI Bots)](https://apify.com/engineer_abz/ai-readiness-geo-auditor)** | `256 MB` · MCP | Audits **75 global AI crawlers/agents**, `/llms.txt`, Google A2A `agent-card.json`, `mcp.json`, **25 AEO JSON-LD schemas**, SSR JS-walls + **auto-generated `/llms.txt`, `robots.txt` & JSON-LD fixes** & daily diffs. |
+| **[Email Deliverability, DMARC, SPF & TLS DNS Audit](https://apify.com/engineer_abz/email-deliverability-dns-auditor)** | `128 MB` · MCP | Fingerprints **142+ MX/ESP & SEG** + **73+ outbound SPF SaaS ESPs**, recursive **SPF 10-lookup check**, DMARC, **55 DKIM selectors**, BIMI, MTA-STS, TLS `:443` & RDAP + **flattened SPF & DMARC fixes** & daily diffs. |
+
+- **SDK, CLI, GitHub Action & Interactive `/llms.txt` / DMARC Web Suite:** [`apify-ai-geo-email-mcp-toolkit`](https://github.com/EngineerAbdullahBinZafar/apify-ai-geo-email-mcp-toolkit) · [Live Web Tools](https://engineerabdullahbinzafar.github.io/apify-ai-geo-email-mcp-toolkit/)
+- **2026 Global 75+ AI Crawlers & `llms.txt` Directory:** [`awesome-ai-crawlers-llms-txt`](https://github.com/EngineerAbdullahBinZafar/awesome-ai-crawlers-llms-txt)
