@@ -801,3 +801,21 @@ Industrial Automation, Embedded RTOS & Control Systems (Siemens · ABB · Bosch 
 
 - **SDK, CLI, GitHub Action & Interactive `/llms.txt` / DMARC Web Suite:** [`apify-ai-geo-email-mcp-toolkit`](https://github.com/EngineerAbdullahBinZafar/apify-ai-geo-email-mcp-toolkit) · [Live Web Tools](https://engineerabdullahbinzafar.github.io/apify-ai-geo-email-mcp-toolkit/)
 - **2026 Global 75+ AI Crawlers & `llms.txt` Directory:** [`awesome-ai-crawlers-llms-txt`](https://github.com/EngineerAbdullahBinZafar/awesome-ai-crawlers-llms-txt)
+
+<!-- APIFY_MCP_SHOWCASE_START -->
+---
+
+## Live Cloud APIs & MCP Flagship Suite (`@engineer_abz` on Apify Store)
+
+> Ultra-lean (`128–256 MB`), deterministic, `$0`-proxy, `$0`-LLM cloud tools ready for **Claude, Cursor, Windsurf (`mcp.apify.com`)**, Python/Node SDKs, GitHub Actions, Google Sheets & n8n/Make.
+
+| Live Apify Cloud Actor | RAM | Price | Core Capabilities |
+| :--- | :---: | :---: | :--- |
+| **[AI Readiness, GEO & `llms.txt` Auditor (75+ AI Bots)](https://apify.com/engineer_abz/ai-readiness-geo-auditor)** | `256 MB` | `$0.0025`/URL | 75 AI bots RFC 9309 + `Content-Signal`, `/llms.txt` link health, Google A2A `agent-card.json`, 25 AEO JSON-LD schemas, sitemap sampling, competitor benchmark, drop-in fixes & `REPORT.md/html` |
+| **[Email Deliverability, DMARC, SPF & TLS DNS Audit](https://apify.com/engineer_abz/email-deliverability-dns-auditor)** | `128 MB` | `$0.0020`/dom | 142+ MX/SEG & 73+ SPF ESPs, recursive SPF 10-lookup & 255-char splitter, DMARC, 55 DKIM + smart hints, BIMI Tiny-PS, MTA-STS, dangling CNAMEs, optional DNSBL, TLS `:443` & RDAP |
+| **[MCP & AI Agent Endpoint Security Auditor](https://apify.com/engineer_abz/mcp-agent-endpoint-auditor)** | `128 MB` | `$0.0020`/ep | `/.well-known/mcp.json`, Google A2A `agent-card.json`, OpenAPI, OAuth 2.1 RFC 9728/8414, HSTS/CORS checks, tool-schema prompt-injection scanner & drop-in fix manifests |
+
+**Open-Source Ecosystem & Free Builders:**
+- **[Royal Web Hub (4 Free Interactive Generators)](https://engineerabdullahbinzafar.github.io/apify-ai-geo-email-mcp-toolkit/)** · **[SDK, CLI, GitHub Action & Google Sheets](https://github.com/EngineerAbdullahBinZafar/apify-ai-geo-email-mcp-toolkit)**
+- **[Awesome 75+ AI Crawlers & `/llms.txt`](https://github.com/EngineerAbdullahBinZafar/awesome-ai-crawlers-llms-txt)** · **[Awesome 142+ ESP & 55 DKIM Fingerprints](https://github.com/EngineerAbdullahBinZafar/awesome-email-deliverability-esp-fingerprints)** · **[Top SaaS AI Readiness Benchmark](https://github.com/EngineerAbdullahBinZafar/top-saas-ai-readiness-benchmark)**
+<!-- APIFY_MCP_SHOWCASE_END -->
