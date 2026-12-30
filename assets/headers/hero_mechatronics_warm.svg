@@ -1,45 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 236" width="960" height="236">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 268" width="900" height="268">
   <defs>
     <linearGradient id="hbg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#fffbeb"/>
-      <stop offset="45%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#ecfeff"/>
+      <stop offset="0%" stop-color="#fffdf5"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f0f9ff"/>
     </linearGradient>
     <linearGradient id="hbdr" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0284c7"/>
       <stop offset="50%" stop-color="#0d9488"/>
       <stop offset="100%" stop-color="#d97706"/>
     </linearGradient>
-    <linearGradient id="acc" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0369a1"/>
-      <stop offset="55%" stop-color="#0f766e"/>
-      <stop offset="100%" stop-color="#b45309"/>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0d9488" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect x="2" y="2" width="956" height="232" rx="20" fill="url(#hbg)" stroke="url(#hbdr)" stroke-width="2.5"/>
-  <circle cx="885" cy="52" r="95" fill="#0284c7" fill-opacity="0.05"/>
-  <circle cx="820" cy="195" r="75" fill="#d97706" fill-opacity="0.06"/>
-  <rect x="36" y="26" width="386" height="28" rx="14" fill="#0f766e" fill-opacity="0.11" stroke="#0f766e" stroke-opacity="0.35" stroke-width="1.2"/>
-  <circle cx="53" cy="40" r="5" fill="#10b981"/>
-  <text x="67" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="800" letter-spacing="1.1" fill="#0f766e">MECHATRONICS &amp; CONTROL SYSTEMS ENGINEER</text>
-  <text x="36" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="40" font-weight="900" letter-spacing="0.6" fill="#0f172a">ENGINEER ABDULLAH BIN ZAFAR</text>
-  <text x="36" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="17.5" font-weight="700" fill="url(#acc)">Robotics (ROS 2)  ·  Control Theory (CBF-QP / MPC / PID)  ·  Industrial PLC  ·  STM32 C/C++  ·  CSWP CAD  ·  Physical AI</text>
-  <line x1="36" y1="152" x2="924" y2="152" stroke="#cbd5e1" stroke-width="1.2"/>
-  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1e293b">
-    <rect x="36" y="168" width="212" height="44" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
-    <text x="50" y="187" font-size="11" font-weight="700" fill="#0284c7">ACADEMIC EXCELLENCE</text>
-    <text x="50" y="204">UET Lahore · 20 A/A+ Merit</text>
 
-    <rect x="260" y="168" width="218" height="44" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
-    <text x="274" y="187" font-size="11" font-weight="700" fill="#0d9488">HARDWARE REALIZATION</text>
-    <text x="274" y="204">100% Lab Builds · CSWP CAD</text>
+  <rect x="3" y="3" width="894" height="262" rx="14" fill="url(#hbg)" stroke="url(#hbdr)" stroke-width="2.5"/>
 
-    <rect x="490" y="168" width="222" height="44" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
-    <text x="504" y="187" font-size="11" font-weight="700" fill="#d97706">INDUSTRIAL AUTOMATION</text>
-    <text x="504" y="204">Interloop HD2 · FATEK PLC/PID</text>
+  <!-- Subtle Animated Top Shimmer Bar -->
+  <rect x="30" y="3" width="180" height="3.5" rx="2" fill="url(#sweep)">
+    <animate attributeName="x" values="30;690;30" dur="5.5s" repeatCount="indefinite"/>
+  </rect>
 
-    <rect x="724" y="168" width="200" height="44" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
-    <text x="738" y="187" font-size="11" font-weight="700" fill="#7c3aed">PHYSICAL AI &amp; CLOUD</text>
-    <text x="738" y="204">27+ Repos · 4 Live MCP APIs</text>
+  <!-- Live Pulse Status Pill -->
+  <rect x="34" y="24" width="420" height="32" rx="16" fill="#0f766e" fill-opacity="0.10" stroke="#0f766e" stroke-opacity="0.35" stroke-width="1.2"/>
+  <circle cx="54" cy="40" r="6" fill="#10b981">
+    <animate attributeName="r" values="5;8;5" dur="2.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0.45;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="70" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="800" letter-spacing="1" fill="#0f766e">MECHATRONICS &amp; CONTROL SYSTEMS ENGINEER</text>
+
+  <!-- Animated Signal Waveform Decoration (Right Corner, Never Overlaps Text) -->
+  <path d="M740 42 L762 42 L772 24 L784 58 L796 30 L808 42 L862 42" fill="none" stroke="#0284c7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="160" stroke-dashoffset="160">
+    <animate attributeName="stroke-dashoffset" values="160;0;0;-160" dur="3.6s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Big Bold Name (Fits Comfortably Inside 900px) -->
+  <text x="34" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="42" font-weight="900" letter-spacing="0.4" fill="#0f172a">ENGINEER ABDULLAH BIN ZAFAR</text>
+
+  <!-- Two-Line Wrapped Crisp Subtitle (ZERO Clipping on Any Screen!) -->
+  <text x="34" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="19" font-weight="700" fill="#0369a1">Robotics (ROS 2)  ·  Control Theory (CBF-QP / MPC / PID)  ·  Embedded C/C++ &amp; Rust</text>
+  <text x="34" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="17.5" font-weight="600" fill="#334155">Industrial PLC Automation  ·  CSWP SolidWorks &amp; DFMA  ·  Physical AI &amp; MCP Cloud APIs</text>
+
+  <line x1="34" y1="184" x2="866" y2="184" stroke="#cbd5e1" stroke-width="1.4"/>
+
+  <!-- 4 Crisp Zero-Overflow Metric Cards -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif">
+    <rect x="34" y="198" width="198" height="50" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+    <text x="48" y="218" font-size="12" font-weight="800" fill="#0284c7">UET LAHORE (FSD)</text>
+    <text x="48" y="238" font-size="15" font-weight="800" fill="#0f172a">20 A/A+ Merit Scholar</text>
+
+    <rect x="245" y="198" width="198" height="50" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+    <text x="259" y="218" font-size="12" font-weight="800" fill="#0d9488">HARDWARE &amp; CAD</text>
+    <text x="259" y="238" font-size="15" font-weight="800" fill="#0f172a">100% Labs · CSWP CAD</text>
+
+    <rect x="456" y="198" width="198" height="50" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+    <text x="470" y="218" font-size="12" font-weight="800" fill="#d97706">INDUSTRIAL PLANT</text>
+    <text x="470" y="238" font-size="15" font-weight="800" fill="#0f172a">Interloop · FATEK PLC</text>
+
+    <rect x="667" y="198" width="199" height="50" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+    <text x="681" y="218" font-size="12" font-weight="800" fill="#7c3aed">OPEN SOURCE &amp; CLOUD</text>
+    <text x="681" y="238" font-size="15" font-weight="800" fill="#0f172a">27+ Repos · 4 MCP APIs</text>
   </g>
 </svg>
