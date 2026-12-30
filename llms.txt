@@ -11,6 +11,8 @@
 - **GitHub**: https://github.com/EngineerAbdullahBinZafar
 - **Live Engineering Web Hub**: https://engineerabdullahbinzafar.github.io/apify-ai-geo-email-mcp-toolkit/
 - **Apify Cloud Store**: https://apify.com/engineer_abz
+- **Glama.ai MCP Server (LIVE)**: https://glama.ai/mcp/servers/EngineerAbdullahBinZafar/apify-ai-geo-email-mcp-toolkit
+- **ORCID iD**: https://orcid.org/0009-0005-5634-9126
 - **LinkedIn**: https://linkedin.com/in/abdullah-bin-zafar
 - **Email**: abz.king.1.9.2003@gmail.com
 
