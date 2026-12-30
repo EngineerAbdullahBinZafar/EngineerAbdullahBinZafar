@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 124" width="960" height="124">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="55%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f0f9ff"/>
+    </linearGradient>
+    <linearGradient id="bdr" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#cbd5e1" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="956" height="120" rx="16" fill="url(#bg)" stroke="url(#bdr)" stroke-width="2"/>
+  <rect x="20" y="22" width="6" height="80" rx="3" fill="url(#bar)"/>
+  <rect x="40" y="22" width="380" height="24" rx="6" fill="#7c3aed" fill-opacity="0.12" stroke="#7c3aed" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="52" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="800" letter-spacing="1.4" fill="#7c3aed">SUB-FIELD 07 · AI INFRASTRUCTURE &amp; MCP CLOUD</text>
+  <text x="40" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="23" font-weight="800" letter-spacing="0.4" fill="#0f172a">Generative &amp; Agentic AI Systems, Model Context Protocol &amp; Live Cloud APIs</text>
+  <text x="40" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#475569">Wan-Video Pilot (267/267 Tests, 18.47 GB MoE Swapper) · 4 Live Commercial Apify MCP Actors · 214-Page Developer Hub</text>
+</svg>
