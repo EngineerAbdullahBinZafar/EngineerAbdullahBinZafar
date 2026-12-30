@@ -23,7 +23,9 @@ Credentials: Top Merit Scholar (20 A/A+ Grades), 100% Lab Hardware Build Rate, C
 <a href="mailto:abz.king.1.9.2003@gmail.com"><img src="https://img.shields.io/badge/Email-Direct_Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://engineerabdullahbinzafar.github.io/apify-ai-geo-email-mcp-toolkit/"><img src="https://img.shields.io/badge/Live_Web_Hub-214%2B_Guides-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Engineering Hub"/></a>
 <a href="https://apify.com/engineer_abz?fpr=abz"><img src="https://img.shields.io/badge/Apify_Store-4_Live_MCP_APIs-00C853?style=for-the-badge&logo=apify&logoColor=white" alt="Apify Store"/></a>
+<a href="https://glama.ai/mcp/servers/EngineerAbdullahBinZafar/apify-ai-geo-email-mcp-toolkit"><img src="https://img.shields.io/badge/Glama.ai-MCP_Server_LIVE-7C3AED?style=for-the-badge" alt="Glama.ai Live MCP Server"/></a>
 <a href="https://polar.sh/abdullah-bin-zafar"><img src="https://img.shields.io/badge/Polar.sh-Sponsor-0062FF?style=for-the-badge&logo=polar&logoColor=white" alt="Polar.sh"/></a>
+<a href="https://orcid.org/0009-0005-5634-9126"><img src="https://img.shields.io/badge/ORCID-0009--0005--5634--9126-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID 0009-0005-5634-9126"/></a>
 
 <br/><br/>
 
